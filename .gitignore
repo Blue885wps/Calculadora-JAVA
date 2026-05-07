@@ -1,0 +1,6 @@
+# Ignorar archivos compilados
+*.class
+target/
+
+# Ignorar configuración de VS Code
+.vscode/
